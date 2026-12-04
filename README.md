@@ -1,6 +1,6 @@
 # YTVID Transcript Extractor
 
-YTVID Transcript Extractor is a local-friendly and Vercel-deployable YouTube transcript extractor. It discovers recent normal videos from a channel, retrieves captions through the official `yt-dlp` Python API, removes deterministic rolling-caption repetition, and returns readable timestamped plain text.
+YTVID Transcript Extractor is a local-first and Vercel-deployable YouTube transcript extractor. It discovers recent normal videos from a channel, retrieves captions through the official `yt-dlp` Python API, removes deterministic rolling-caption repetition, and returns readable timestamped plain text, and export readable transcripts through a Vercel-ready React and FastAPI application.
 
 The application never downloads video or audio. Subtitle payloads are processed in memory inside the individual request that asked for them.
 
