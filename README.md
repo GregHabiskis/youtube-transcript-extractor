@@ -4,6 +4,8 @@ YTVID Transcript Extractor is a local-friendly and Vercel-deployable YouTube tra
 
 The application never downloads video or audio. Subtitle payloads are processed in memory inside the individual request that asked for them.
 
+![Preview](preview.png)
+
 ## What It Does
 
 - Accepts YouTube channel roots, handles, `/videos` URLs, individual video URLs, and `youtu.be` URLs.
